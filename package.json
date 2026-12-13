@@ -1,0 +1,20 @@
+{
+  "name": "bus-arrival-estimate",
+  "version": "0.1.0",
+  "description": "Estimate bus arrival time from distance, speed, stops and dwell time.",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "license": "MIT",
+  "keywords": [
+    "bus",
+    "transit",
+    "taiwan",
+    "eta"
+  ]
+}
